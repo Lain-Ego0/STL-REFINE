@@ -1,0 +1,5 @@
+{
+  "name": "STL Mono Analyzer",
+  "description": "A minimalist black-and-white STL file analyzer and editor. Upload your 3D models to check face counts and perform basic transformations.",
+  "requestFramePermissions": []
+}
